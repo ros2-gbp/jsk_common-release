@@ -1,1 +1,1 @@
-{"base": "0072396fd6", "parent": "debian/rolling/jsk_ros1_ros2_compat", "previous": "b4bc829ef4", "trim": "", "trimbase": ""}
+{"base": "5a947adf2d", "parent": "debian/rolling/jsk_ros1_ros2_compat", "previous": "0c82eec21f", "trim": "", "trimbase": ""}
